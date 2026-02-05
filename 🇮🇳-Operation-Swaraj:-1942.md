@@ -1,8 +1,3 @@
-This is a complete, themed rulebook for **"Operation Swaraj: 1942"**. It is designed to be accessible to people who don't know the original game while keeping the core mechanics intact.
-
----
-
-# 🇮🇳 Operation Swaraj: 1942
 **A Social Deduction Game of Revolution and Betrayal**
 
 It is 1942. The "Quit India" movement is at its peak. India is on the verge of breaking free from the British Raj. However, within the inner circles of the freedom struggle, British informants and a **Secret Viceroy** have infiltrated the movement to sabotage the dream of *Purna Swaraj* (Total Independence).
