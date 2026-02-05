@@ -36,6 +36,38 @@ Players are divided into two secret teams:
 
 ---
 
+## ⚙️ Game Setup
+
+### 1. Role Distribution
+Depending on the number of players, prepare an envelope for each person containing one **Identity Card** and one **Party Membership Card**.
+
+| Players | Satyagrahis (Liberals) | Loyalists (Fascists) | Secret Viceroy (Hitler) |
+|:--- |:--- |:--- |:--- |
+| **5 players** | 3 | 1 | 1 |
+| **6 players** | 4 | 1 | 1 |
+| **7 players** | 4 | 2 | 1 |
+| **8 players** | 5 | 2 | 1 |
+| **9 players** | 5 | 3 | 1 |
+| **10 players** | 6 | 3 | 1 |
+
+### 2. The Deck
+*   Shuffle the **11 Raj Policy cards** (Fascist) and **6 Swaraj Policy cards** (Liberal) together to form the "Movement Deck."
+*   Place the **Election Tracker** marker on the "0" spot.
+
+### 3. The Night Phase (The Secret Meeting)
+Everyone closes their eyes. The following happens to let the traitors identify each other:
+
+*   **For 5-6 Players:**
+    1. Loyalists and the Secret Viceroy both open their eyes and look at each other so they know who is on their team.
+    2. Everyone closes their eyes again.
+    3. Everyone wakes up.
+
+*   **For 7-10 Players:**
+    1. The **Loyalists** open their eyes and look at each other.
+    2. The **Secret Viceroy** keeps their eyes closed but puts their **THUMB UP** so the Loyalists know who they are. (The Viceroy does *not* know who the Loyalists are).
+    3. Everyone closes eyes/lowers thumbs.
+    4. Everyone wakes up.
+
 ## 🗳️ The Gameplay Loop
 
 The game moves in rounds. Each round consists of an **Election**, a **Legislative Session**, and an **Executive Action**.
