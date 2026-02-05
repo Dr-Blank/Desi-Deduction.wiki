@@ -1,5 +1,5 @@
-*   **Themes**
-    *   [[🇮🇳 Operation Swaraj: 1942]]
+* **Themes**
+  * [[🇮🇳 Operation Swaraj: 1942]]
 
-*   **Contribute**
-    *   [[Theme-Template]]
+* **Contribute**
+  * [[Theme-Template]]
